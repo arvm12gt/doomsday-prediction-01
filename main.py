@@ -3,8 +3,8 @@
 Writes a single deterministic one-line doomsday prediction to
 /output/entry.txt. The line anchors doomsday on asteroid Apophis's real,
 checkable close-approach date (April 13, 2029) and races the end of the
-world against Elon Musk's Mars rocket, ending on the result that NASA
-still bills him for parking.
+world against Elon Musk's Mars rocket, ending on the result that the
+losing rocket still gets a parking ticket.
 """
 
 import os
@@ -12,7 +12,7 @@ import os
 ENTRY = (
     "The world ends on April 13, 2029, when asteroid Apophis finally keeps "
     "its appointment \u2014 beating Elon Musk's Mars rocket by eleven minutes, "
-    "and NASA still bills him for parking."
+    "and the rocket still gets a parking ticket."
 )
 
 OUTPUT_DIR = "/output"
